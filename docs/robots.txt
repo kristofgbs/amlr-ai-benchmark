@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kristofgbs.github.io/amlr-ai-benchmark/sitemap.xml
+# llms.txt: https://kristofgbs.github.io/amlr-ai-benchmark/llms.txt

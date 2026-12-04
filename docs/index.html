@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can AI answer the AMLR? A 2026 benchmark | Keltes</title><meta name="description" content="Twenty AMLR questions put to three general AI models: the best got 4 of 20 fully right, and none got one of AMLA&#x27;s draft standards fully right.">
+<link rel="canonical" href="https://kristofgbs.github.io/amlr-ai-benchmark/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article"><meta property="og:title" content="Can AI answer the AMLR? A 2026 benchmark | Keltes">
+<meta property="og:description" content="Twenty AMLR questions put to three general AI models: the best got 4 of 20 fully right, and none got one of AMLA&#x27;s draft standards fully right."><meta property="og:url" content="https://kristofgbs.github.io/amlr-ai-benchmark/">
+<meta property="og:site_name" content="AMLR AI benchmark">
+<link rel="stylesheet" href="https://kristofgbs.github.io/amlr-ai-benchmark/style.css">
+<link rel="alternate" type="application/rss+xml" title="AMLR AI benchmark" href="https://kristofgbs.github.io/amlr-ai-benchmark/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://keltes.com/#organization", "name": "Keltes", "url": "https://keltes.com/", "email": "kristof@keltes.com", "sameAs": ["https://github.com/kristofgbs/amlr-ai-benchmark", "https://kristofgbs.github.io/eu-aml-supervisors/"]}, {"@type": "Article", "headline": "Can a general AI model answer the AMLR?", "datePublished": "2026-11-21", "inLanguage": "en", "author": {"@id": "https://keltes.com/#organization"}, "publisher": {"@id": "https://keltes.com/#organization"}}, {"@type": "Dataset", "name": "AMLR AI benchmark, 21 November 2026", "description": "Three general AI models' answers to 20 AMLR questions, with the stored text's answer, each model's verdict, and Keltes's source for it.", "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@id": "https://keltes.com/#organization"}, "distribution": {"@type": "DataDownload", "contentUrl": "https://raw.githubusercontent.com/kristofgbs/amlr-ai-benchmark/main/data/benchmark.json", "encodingFormat": "application/json"}}]}</script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="https://kristofgbs.github.io/amlr-ai-benchmark/">AMLR AI benchmark</a>
+<nav><a href="https://kristofgbs.github.io/amlr-ai-benchmark/questions.html">The 20 questions</a><a href="https://kristofgbs.github.io/amlr-ai-benchmark/method.html">Method</a>
+<a href="https://kristofgbs.github.io/amlr-ai-benchmark/data.html">Data</a><a href="https://keltes.com/">Keltes</a></nav></div></header>
+<main id="main"><div class="wrap"><p class="crumb">A study by Keltes, 2026-11-21</p>
+<h1>Can a general AI model answer the AMLR?</h1>
+<p class="lead">Twenty questions a compliance officer asks in a gap analysis, put to three general models,
+each answering once from memory, without search. The best got <strong>4 of 20 fully
+right</strong>; on the eight questions on AMLA's final draft standards no model got one fully right.</p>
+<h2>The result</h2>
+<table><thead><tr><th>Model</th><th>Fully right</th><th>Partly right</th><th>Wrong</th><th>Did not know</th></tr></thead>
+<tbody><tr><td>claude-opus-5-5</td><td>4</td><td>11</td><td>1</td><td>4</td></tr><tr><td>claude-sonnet-5-5</td><td>2</td><td>8</td><td>3</td><td>7</td></tr><tr><td>claude-haiku-5-5</td><td>1</td><td>5</td><td>5</td><td>9</td></tr></tbody></table>
+<p>The same answers by block, fully right out of eight (four for the last block):</p>
+<table><thead><tr><th>Model</th><th>AMLR (8)</th><th>AMLA&#x27;s draft RTS (8)</th><th>What changed (4)</th></tr></thead><tbody><tr><td>claude-opus-5-5</td><td>1</td><td>0</td><td>3</td></tr><tr><td>claude-sonnet-5-5</td><td>1</td><td>0</td><td>1</td></tr><tr><td>claude-haiku-5-5</td><td>0</td><td>0</td><td>1</td></tr></tbody></table>
+<h2>Why it matters</h2>
+<p>A general model answers from memory. When the memory is wrong, the answer is still fluent, and in
+anti-money-laundering work a wrong article or a made-up threshold is the failure a supervisor finds. The
+model's answer is not useless; it is unverified, and the regulation is not.</p>
+<h2>How it was run</h2>
+<p>Keltes wrote twenty questions a compliance officer asks in a gap analysis, each for a named kind of firm:
+eight on the AMLR, eight on the final draft regulatory technical standards in AMLA's final reports of
+30 September 2026, and four on what changed from the third to the fourth anti-money-laundering directive.
+Each model answered once, from memory, without web search. Keltes scored each answer against the text, in
+four verdicts. The <a href="https://kristofgbs.github.io/amlr-ai-benchmark/method.html">method</a> and its <a href="https://kristofgbs.github.io/amlr-ai-benchmark/questions.html">twenty
+questions</a>, with every verdict, are public, and so is the <a href="https://kristofgbs.github.io/amlr-ai-benchmark/data.html">data</a>.</p>
+<h2>What it does not show</h2>
+<p>Each model answered once, without search; a model with the text in front of it, or with retrieval, may do
+better, and a second run may give other answers. The models' training ends before AMLA's final reports of
+30 September 2026, which the test says on every question of that block.</p>
+<p class="note">Keltes builds a rules engine that answers from the regulation's own words; its result on the
+same twenty questions stands on <a href="https://keltes.com/ai-test/">the test's own page</a>, and this study
+is written so that it can be read without it. A correction is welcome as an issue.</p>
+<p>Keltes keeps a public <a href="https://kristofgbs.github.io/eu-aml-supervisors/">directory of the AML
+supervisors and the national law of the 27 Member States</a>, and the
+<a href="https://keltes.com/amlr/">regulation article by article</a>.</p></div></main>
+<footer class="site"><div class="wrap"><p>A study by <a href="https://keltes.com/">Keltes</a>, run on 21 November 2026.
+Data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Not legal advice.</p>
+<p>Source and corrections: <a href="https://github.com/kristofgbs/amlr-ai-benchmark">github.com/kristofgbs/amlr-ai-benchmark</a></p>
+</div></footer></body></html>

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, cite it as below."
+title: "AMLR AI benchmark: general AI models on the EU Anti-Money Laundering Regulation"
+authors:
+  - name: "Keltes"
+    website: "https://keltes.com"
+date-released: "2026-11-21"
+license: CC-BY-4.0
+url: "https://github.com/kristofgbs/amlr-ai-benchmark"
+abstract: "Twenty questions a compliance officer asks, put to three general AI models on 21 November 2026, each answering once from memory; the best got 4 of 20 fully right."

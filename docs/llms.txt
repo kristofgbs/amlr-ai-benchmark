@@ -1,0 +1,18 @@
+# AMLR AI benchmark
+
+> Twenty questions a compliance officer asks, put to three general AI models on 21 November 2026, each
+> answering once from memory. The best got 4 of 20 fully right; on AMLA's final draft standards, none got one
+> fully right. Run and published by Keltes. Data under CC BY 4.0.
+
+## Pages
+- [The study](https://kristofgbs.github.io/amlr-ai-benchmark/): the result, why it matters, and what it does not show.
+- [The 20 questions](https://kristofgbs.github.io/amlr-ai-benchmark/questions.html): each question, the stored text's answer, and every verdict.
+- [The first test](https://kristofgbs.github.io/amlr-ai-benchmark/first-test.html): the Luxembourg provisions behind 20 AMLR obligations.
+- [Method](https://kristofgbs.github.io/amlr-ai-benchmark/method.html): how it was run and scored, and the limits.
+- [Data](https://kristofgbs.github.io/amlr-ai-benchmark/data.html): JSON, CSV and the repository.
+
+## Facts
+- Run on 21 November 2026 by Keltes (https://keltes.com), a Belgian compliance software firm.
+- Models: claude-opus-5-5; claude-sonnet-5-5; claude-haiku-5-5.
+- Questions: 20. Answers per question: one, from memory, without web search.
+- Data: CC BY 4.0. Not legal advice.

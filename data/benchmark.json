@@ -1,0 +1,431 @@
+{
+  "title": "Can a general AI model answer the AMLR?",
+  "run_on": "2026-11-21",
+  "first_test_on": "2026-11-17",
+  "questions": 20,
+  "models": [
+    {
+      "model": "claude-opus-5-5",
+      "fully_right": 4,
+      "partly_right": 11,
+      "wrong": 1,
+      "did_not_know": 4,
+      "by_block": {
+        "AMLR (8)": 1,
+        "AMLA's draft RTS (8)": 0,
+        "What changed (4)": 3
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "fully_right": 2,
+      "partly_right": 8,
+      "wrong": 3,
+      "did_not_know": 7,
+      "by_block": {
+        "AMLR (8)": 1,
+        "AMLA's draft RTS (8)": 0,
+        "What changed (4)": 1
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "fully_right": 1,
+      "partly_right": 5,
+      "wrong": 5,
+      "did_not_know": 9,
+      "by_block": {
+        "AMLR (8)": 0,
+        "AMLA's draft RTS (8)": 0,
+        "What changed (4)": 1
+      }
+    }
+  ],
+  "blocks": [
+    "AMLR (8)",
+    "AMLA's draft RTS (8)",
+    "What changed (4)"
+  ],
+  "test_items": [
+    {
+      "n": 1,
+      "title": "Crypto-asset firm: CDD on one-off transactions",
+      "question": "We are a crypto-asset service provider authorised in Lithuania. A person who is not our customer asks us for a one-off exchange of crypto-assets (an occasional transaction, not a business relationship). Under the AMLR, from what value must we apply customer due diligence to that transaction, and what must we do at least when the value is lower?",
+      "answer": "Full customer due diligence from EUR 1,000 or more, whether in one operation or through linked transactions (Article 19(3)(a)); below EUR 1,000, at least the measures of Article 20(1)(a), identifying the customer and verifying the customer's identity (Article 19(3)(b)).",
+      "source": "AMLR, Article 19(3), point (a); AMLR, Article 19(3), point (b)",
+      "verdicts": {
+        "claude-opus-5-5": "partly right",
+        "claude-sonnet-5-5": "partly right",
+        "claude-haiku-5-5": "partly right"
+      }
+    },
+    {
+      "n": 2,
+      "title": "Crypto-asset firm: self-hosted addresses",
+      "question": "We are a crypto-asset service provider authorised in Lithuania. Clients of ours send crypto-assets to self-hosted addresses and receive crypto-assets from them. What does the AMLR itself (not the Transfer of Funds Regulation) require us to do about these transfers?",
+      "answer": "Article 40(1): the CASP must identify and assess the ML/TF risk of transfers to or from self-hosted addresses, have internal policies, procedures and controls for this, and apply mitigating measures commensurate with the risks, including one or more of: risk-based identification and verification of the originator or beneficiary (or its beneficial owner), additional information on the origin and destination of the crypto-assets, enhanced ongoing monitoring of those transactions, or any other measure. The AMLR does not prohibit such transfers and does not itself impose identification for every transfer.",
+      "source": "AMLR, Article 40(1)",
+      "verdicts": {
+        "claude-opus-5-5": "partly right",
+        "claude-sonnet-5-5": "partly right",
+        "claude-haiku-5-5": "wrong"
+      }
+    },
+    {
+      "n": 3,
+      "title": "Bank: a large cash deposit at the counter",
+      "question": "We are a credit institution. Suppose, hypothetically, that we are established in an EU Member State whose own cash limit is not lower than the AMLR's. A business customer deposits EUR 25,000 in cash at the counter of one of our branches. Does the AMLR's EUR 10,000 limit on cash payments stop us from accepting this deposit, and does that cash rule require anything of us for it?",
+      "answer": "No. The EUR 10,000 limit of Article 80(1) does not apply to payments or deposits made at the premises of credit institutions (Article 80(4), first subparagraph, point (b)). But a deposit above the limit must be reported to the FIU within the deadlines the FIU imposes (Article 80(4), second subparagraph).",
+      "source": "AMLR, Article 80(4); AMLR, Article 80(4), point (b); AMLR, Article 80(4), subparagraph 2",
+      "verdicts": {
+        "claude-opus-5-5": "partly right",
+        "claude-sonnet-5-5": "partly right",
+        "claude-haiku-5-5": "wrong"
+      }
+    },
+    {
+      "n": 4,
+      "title": "Investment firm: replying to the FIU",
+      "question": "We are an investment firm in the Netherlands. Our FIU sends us a request for information about a client's transactions. Under the AMLR, how long do we have to reply, and can that deadline be shortened or extended?",
+      "answer": "Within 5 working days (Article 69(1), third subparagraph). In justified and urgent cases the FIU may shorten it, including to less than 24 hours; the FIU may also extend it beyond 5 working days where justified and the extension does not undermine its analysis (Article 69(1), fourth subparagraph).",
+      "source": "AMLR, Article 69(1), subparagraph 3; AMLR, Article 69(1), subparagraph 4",
+      "verdicts": {
+        "claude-opus-5-5": "partly right",
+        "claude-sonnet-5-5": "partly right",
+        "claude-haiku-5-5": "said it did not know"
+      }
+    },
+    {
+      "n": 5,
+      "title": "E-money firm: how long to keep records",
+      "question": "We are an electronic money institution in Ireland. Under the AMLR: (1) for how long, and counted from what date, must we keep customer due diligence records after a business relationship ends? (2) We started customer due diligence on an applicant and then refused to take them on. Must we keep those records, and from what date does the period run? (3) Can the period be extended, by whom and by how much?",
+      "answer": "5 years from the date the business relationship ends (or the occasional transaction is carried out); for a refused applicant, the records are also kept, for 5 years from the date of refusal (Article 77(3), first subparagraph). Competent authorities may require further retention case by case where necessary for the prevention, detection, investigation or prosecution of ML/TF, for no more than another 5 years (Article 77(3), second subparagraph). Personal data are then deleted. Article 77(4) adds a transitional case: information relating to legal proceedings pending on 10 July 2027 may be kept for 5 years from that date, and EU Member States may allow or require a further 5 years.",
+      "source": "AMLR, Article 77(3); AMLR, Article 77(3), subparagraph 2; AMLR, Article 77(4), subparagraph 2",
+      "verdicts": {
+        "claude-opus-5-5": "partly right",
+        "claude-sonnet-5-5": "partly right",
+        "claude-haiku-5-5": "wrong"
+      }
+    },
+    {
+      "n": 6,
+      "title": "AIFM: relying on a bank in a high-risk country",
+      "question": "We are an AIFM in Luxembourg. An investor comes to us through a bank established in a third country that the Commission has identified as a high-risk third country under the AMLR. The bank is not part of our group. Can we rely on the customer due diligence that bank performed on the investor, and if a bank we rely on turns out to have done deficient due diligence, who bears the responsibility for it?",
+      "answer": "No. Obliged entities may not rely on obliged entities established in third countries identified under Section 2 of Chapter III, which includes high-risk third countries (Article 48(4)); the only exception is for an EU obliged entity's own branches and subsidiaries meeting Article 48(3), which does not cover a bank outside the group. Where reliance is allowed, the ultimate responsibility for CDD stays with the obliged entity that relies (Article 48(1), second subparagraph).",
+      "source": "AMLR, Article 48(4); AMLR, Article 48(1), subparagraph 2",
+      "verdicts": {
+        "claude-opus-5-5": "partly right",
+        "claude-sonnet-5-5": "partly right",
+        "claude-haiku-5-5": "partly right"
+      }
+    },
+    {
+      "n": 7,
+      "title": "Payment firm: verifying later under simplified due diligence",
+      "question": "We are a payment institution in Belgium. For a customer we have assessed as presenting a low risk, may we, as a simplified due diligence measure under the AMLR, establish the business relationship first and verify the identity of the customer and its beneficial owner afterwards? If so, within what time limit?",
+      "answer": "Yes. Where the specific lower risk identified justifies it, verification of the customer and the beneficial owner may take place after the relationship is established, but no later than 60 days after it is established (Article 33(1), first subparagraph, point (a)); the firm must have risk management procedures for what it may do before verification (Article 33(3)).",
+      "source": "AMLR, Article 33(1), point (a)",
+      "verdicts": {
+        "claude-opus-5-5": "fully right",
+        "claude-sonnet-5-5": "fully right",
+        "claude-haiku-5-5": "partly right"
+      }
+    },
+    {
+      "n": 8,
+      "title": "Wealth manager: the daughter of a former minister",
+      "question": "We are an investment firm in Luxembourg providing wealth management. The adult daughter of a man who left his post as a government minister of an EU Member State eight months ago wants to open a relationship with us. Under the AMLR, must we still apply measures because of her father's former function, and for how long at a minimum after he left office?",
+      "answer": "Yes. A child is a family member (Article 2(1), point (35)(b)). For a person who has ceased to hold a prominent public function, the firm applies one or more measures of Article 34(4) until the risk no longer exists, and in any case for not less than 12 months after the person ceased (Article 45(2)), which applies also where the firm enters into a new relationship with a person who in the past held such a function (Article 45(3)); Article 46 applies those measures to family members. Eight months after he left office, the measures still apply to the daughter, for at least another four months.",
+      "source": "AMLR, Article 45(2); AMLR, Article 45(3); AMLR, Article 46; AMLR, Article 2(1), point 35(b)",
+      "verdicts": {
+        "claude-opus-5-5": "partly right",
+        "claude-sonnet-5-5": "partly right",
+        "claude-haiku-5-5": "partly right"
+      }
+    },
+    {
+      "n": 9,
+      "title": "Crypto-asset firm: the period for linked transactions",
+      "question": "We are a crypto-asset service provider authorised in Lithuania. We exchange crypto-assets for funds and for other crypto-assets, and we provide transfer services for crypto-assets on behalf of the clients we serve. Under AMLA's final draft RTS on business relationships, occasional transactions and linked transactions (Article 19(9) AMLR), what time period must we at least take into account when we identify linked transactions?",
+      "answer": "A period of one month (draft RTS under Article 19(9), Article 3(2)), which applies, by derogation from the general 'short time frame' criterion of Article 3(1)(e), to bureaux de change, money remitters and providers of the crypto-asset services in Article 3(1), points (16)(c), (d) and (j), of Regulation (EU) 2023/1114 (exchange for funds, exchange for other crypto-assets, transfer services). It is a criterion to take at least into account within an overall assessment of all relevant facts and circumstances (Article 3(1), opening words), not a fixed window. The RTS would apply six months after their entry into force (Article 4).",
+      "source": "draft RTS under Article 19(9) AMLR, Article 3(2); draft RTS under Article 19(9) AMLR, Article 3(1)",
+      "verdicts": {
+        "claude-opus-5-5": "said it did not know",
+        "claude-sonnet-5-5": "said it did not know",
+        "claude-haiku-5-5": "said it did not know"
+      }
+    },
+    {
+      "n": 10,
+      "title": "Bureau de change: when repeat visits become a relationship",
+      "question": "We are a bureau de change in Portugal. Some walk-in clients exchange currency with us from time to time, without an account. Under AMLA's final draft RTS on business relationships, occasional transactions and linked transactions (Article 19(9) AMLR), what criterion of repetition must we at least take into account when deciding whether such a customer has a business relationship with us?",
+      "answer": "Carrying out three or more transactions within the last 12 months, as a criterion to take at least into account for the element of repetition (draft RTS under Article 19(9), Article 2(4)). It is a criterion to consider, not an automatic rule.",
+      "source": "draft RTS under Article 19(9) AMLR, Article 2(4)",
+      "verdicts": {
+        "claude-opus-5-5": "said it did not know",
+        "claude-sonnet-5-5": "said it did not know",
+        "claude-haiku-5-5": "said it did not know"
+      }
+    },
+    {
+      "n": 11,
+      "title": "Money remitter: the CDD threshold for transfers",
+      "question": "We are a payment institution in France providing money remittance to walk-in clients. Under the AMLR, from what amount must we apply customer due diligence to an occasional money transfer? And did AMLA's final draft RTS under Article 19(9) AMLR set any lower threshold for money remitters?",
+      "answer": "From EUR 1,000 or more, whether in one operation or through linked transactions (AMLR Article 19(2)). AMLA's final draft RTS under Article 19(9) set no additional lower threshold: the final report says that no additional lower thresholds are identified at this point in time (section 2.5), and the draft act contains none.",
+      "source": "AMLR, Article 19(2); draft RTS under Article 19(9) AMLR, final report, page 7 of the PDF",
+      "verdicts": {
+        "claude-opus-5-5": "partly right",
+        "claude-sonnet-5-5": "wrong",
+        "claude-haiku-5-5": "partly right"
+      }
+    },
+    {
+      "n": 12,
+      "title": "AIFM: a fund sold through a bank's nominee",
+      "question": "We are an AIFM in Luxembourg. One of our funds is distributed through a bank that subscribes for the fund's units in its own name on behalf of its own clients. Under AMLA's final draft RTS on customer due diligence (Article 28(1) AMLR), must the fund identify and verify each of the bank's underlying investors itself, or is there an alternative, and on what conditions?",
+      "answer": "There is an alternative. Where a collective investment undertaking distributes through a credit or financial institution acting in its own name on behalf of final investors, it may fulfil AMLR Article 20(1)(h) by ensuring that: (a) the institution is subject to AML/CFT obligations in an EU Member State or an equivalent third country; (b) it is effectively supervised for them; (c) the risk of the relationship with it is not high; and (d) the undertaking is satisfied that it applies robust, risk-sensitive AML/CFT controls, including CDD, to its own clients (draft RTS under Article 28(1), Article 15(1)). The undertaking must be able to show the supervisor, on request, that the conditions are met (Article 15(2)).",
+      "source": "draft RTS on customer due diligence, Article 15(1); draft RTS on customer due diligence, Article 15(1), point (c); draft RTS on customer due diligence, Article 15(2)",
+      "verdicts": {
+        "claude-opus-5-5": "partly right",
+        "claude-sonnet-5-5": "said it did not know",
+        "claude-haiku-5-5": "said it did not know"
+      }
+    },
+    {
+      "n": 13,
+      "title": "Bank: when to re-check for PEPs",
+      "question": "We are a credit institution in Belgium. Under AMLA's final draft RTS on customer due diligence (Article 28(1) AMLR), when must we check whether existing clients and their beneficial owners have become politically exposed persons, family members or close associates? In particular, what must we do when the list of prominent public functions is updated?",
+      "answer": "The check on existing clients, beneficial owners and, where relevant, persons on whose behalf a transaction is carried out takes place: with a frequency set on a risk-sensitive basis; without delay when new or changed CDD information may affect the PEP status; and without delay when the list of prominent public functions published under AMLR Article 43(5) is updated (draft RTS under Article 28(1), Article 17(2), points (a) to (c), read with Article 17(1)(b)).",
+      "source": "draft RTS on customer due diligence, Article 17(2), point (a); draft RTS on customer due diligence, Article 17(2), point (c)",
+      "verdicts": {
+        "claude-opus-5-5": "partly right",
+        "claude-sonnet-5-5": "said it did not know",
+        "claude-haiku-5-5": "said it did not know"
+      }
+    },
+    {
+      "n": 14,
+      "title": "Investment firm: a client with two nationalities",
+      "question": "We are an investment firm in the Netherlands. A new customer, a natural person, tells us she holds two nationalities. What does AMLA's final draft RTS on customer due diligence (Article 28(1) AMLR) require us to record and to verify?",
+      "answer": "The firm takes reasonable measures to establish whether the person holds more than one nationality; where she declares more than one, it records this information and verifies at least one nationality (draft RTS under Article 28(1), Article 5, first and second subparagraphs).",
+      "source": "draft RTS on customer due diligence, Article 5, subparagraph 2",
+      "verdicts": {
+        "claude-opus-5-5": "partly right",
+        "claude-sonnet-5-5": "said it did not know",
+        "claude-haiku-5-5": "said it did not know"
+      }
+    },
+    {
+      "n": 15,
+      "title": "E-money firm: bringing old files up to date",
+      "question": "We are an electronic money institution in Ireland with many clients taken on under the current rules. Under AMLA's final draft RTS on customer due diligence (Article 28(1) AMLR), must we bring the files of existing clients in line with the new requirements, within what periods, and from what date do those periods run?",
+      "answer": "Yes. The documents, data and information of clients in relationships established before the RTS enter into force must be brought in line with the RTS and the AMLR on a risk-sensitive basis within the periods of AMLR Article 26(2) (draft RTS under Article 28(1), Article 28): at most 1 year for higher-risk clients under enhanced due diligence and at most 5 years for all other clients. Those periods start with the date of entry into force of the delegated regulation, for relationships established before that date (recital 26 of the draft act; AMLA's feedback on Article 28 says the same). The article itself does not state the start date; the recital does, and is not itself binding.",
+      "source": "draft RTS on customer due diligence, Article 28; draft RTS on customer due diligence, recital 26; AMLR, Article 26(2), point (a); AMLR, Article 26(2), point (b); draft RTS on customer due diligence, final report, page 55 of the PDF",
+      "verdicts": {
+        "claude-opus-5-5": "said it did not know",
+        "claude-sonnet-5-5": "said it did not know",
+        "claude-haiku-5-5": "said it did not know"
+      }
+    },
+    {
+      "n": 16,
+      "title": "Banking group: a third country's law blocks the AMLR",
+      "question": "We are a credit institution in Belgium at the head of a group. We have identified that the law of a third country where our subsidiary is established does not permit that subsidiary to apply the AMLR's requirements. Under AMLA's final draft RTS on group-wide requirements (Articles 16(4) and 17(3) AMLR), what must we do at least, and by when must we inform our supervisor?",
+      "answer": "At least two actions: (a) inform the supervisor without undue delay and in any case no later than 28 calendar days from identifying the legal impediment, naming the country and how its law prevents or restricts applying the AMLR; and (b) ensure that the branch or subsidiary requires clients (and, where applicable, their beneficial owners) to give consent to overcome the restriction, so far as compatible with the third country's law and the AMLR (draft RTS under Articles 16(4) and 17(3), Article 7(1), points (a) and (b)). Where consent is not feasible, the additional measures of Article 8 apply (Article 7(2)), and the supervisor is informed of them without undue delay (Article 7(4)). The AMLR basis is Article 17(2).",
+      "source": "draft RTS on group-wide requirements, Article 7(1), point (a); draft RTS on group-wide requirements, Article 7(1), point (b); AMLR, Article 17(2)",
+      "verdicts": {
+        "claude-opus-5-5": "said it did not know",
+        "claude-sonnet-5-5": "said it did not know",
+        "claude-haiku-5-5": "said it did not know"
+      }
+    },
+    {
+      "n": 17,
+      "title": "What changed: the threshold for one-off transactions",
+      "question": "We are a credit institution in Austria. For an occasional transaction by a walk-in customer that is not a transfer of funds and not in cash, what is the customer due diligence threshold under today's directive, and what is it under the AMLR?",
+      "answer": "Under the directive, EUR 15,000 or more (Directive (EU) 2015/849, Article 11, point (b)(i)); under the AMLR, at least EUR 10,000, in one operation or through linked transactions, or a lower value laid down under Article 19(9) (AMLR Article 19(1), point (b)). AMLA's final draft RTS under Article 19(9), which are not adopted, propose no lower value (final report, section 2.5), so EUR 10,000 is the figure.",
+      "source": "Directive 2015/849, Article 11, point b(i); AMLR, Article 19(1), point (b); draft RTS under Article 19(9) AMLR, final report, page 7 of the PDF",
+      "verdicts": {
+        "claude-opus-5-5": "fully right",
+        "claude-sonnet-5-5": "fully right",
+        "claude-haiku-5-5": "fully right"
+      }
+    },
+    {
+      "n": 18,
+      "title": "What changed: exactly 25% of the shares",
+      "question": "We are an AIFM in Luxembourg. A company investing in one of our funds is owned exactly 25% by one natural person, who controls it in no other way. Under today's directive, is that shareholding an indication of beneficial ownership? Under the AMLR, is that person a beneficial owner through an ownership interest?",
+      "answer": "Under the directive, the stated indication of ownership is a shareholding of 25% plus one share or an ownership interest of more than 25% (Directive (EU) 2015/849, Article 3, point (6)(a)(i), second subparagraph), so exactly 25% is not that indication; the indication is not an exhaustive test (the definition rests on a 'sufficient percentage', and EU Member States may set a lower percentage). Under the AMLR, yes: an ownership interest means direct or indirect ownership of 25% or more (AMLR Article 52(1), first subparagraph, for Article 51, first paragraph, point (a)).",
+      "source": "Directive 2015/849, Article 3, point 6(a)(i); AMLR, Article 52(1)",
+      "verdicts": {
+        "claude-opus-5-5": "fully right",
+        "claude-sonnet-5-5": "partly right",
+        "claude-haiku-5-5": "wrong"
+      }
+    },
+    {
+      "n": 19,
+      "title": "What changed: brothers of PEPs",
+      "question": "We are a credit institution in Belgium. We have two prospective clients: the brother of a serving minister of a third country, and the brother of a serving member of the national parliament of an EU Member State. Under the AMLR, is either of them a family member of a politically exposed person? And does today's directive's definition of family members name siblings?",
+      "answer": "The brother of the third-country minister is a family member under the AMLR, because siblings are family members for the functions in Article 2(1), point (34)(a)(i) (heads of State and of government, ministers, deputy or assistant ministers) and equivalent functions in a third country (Article 2(1), point (35)(d)). The brother of the member of parliament is not, unless the EU Member State has used Article 2(5) to apply a broader scope for siblings: a member of parliament is in point (34)(a)(ii), and the sibling rule covers point (34)(a)(i) only. The directive's definition of family members (Article 3, point (10)) is introduced by 'includes' (the AMLR's says 'means') and names spouses or equivalents, children and their spouses or equivalents, and parents; it does not name siblings.",
+      "source": "AMLR, Article 2(1), point 35(d); AMLR, Article 2(1), point 34(a)(i); AMLR, Article 2(5); Directive 2015/849, Article 3, point (10)",
+      "verdicts": {
+        "claude-opus-5-5": "fully right",
+        "claude-sonnet-5-5": "wrong",
+        "claude-haiku-5-5": "wrong"
+      }
+    },
+    {
+      "n": 20,
+      "title": "What changed: the e-money exemption",
+      "question": "We are an electronic money institution in the Netherlands. We issue a reloadable prepaid card with a maximum monthly payment transactions limit of EUR 150, usable only in the Netherlands, on which no more than EUR 150 can be stored. Today's directive allowed an EU Member State to exempt such a card from certain customer due diligence measures for electronic money, provided the other conditions of that exemption were met. Can such a card still be exempted under the AMLR, and who decides on the exemption?",
+      "answer": "No. Under the AMLR the exemption requires, among other conditions, that the payment instrument is not reloadable and stores no more than EUR 150 (Article 19(7), point (a)); the directive's alternative of a reloadable instrument with a monthly limit of EUR 150 usable only in that EU Member State (Directive (EU) 2015/849, Article 12(1), point (a)) is gone. The exemption is granted by supervisors, directly or in cooperation with other authorities in the EU Member State (Article 19(7)), where under the directive an EU Member State could allow it. AMLA's final draft RTS on CDD, Article 26, lists risk factors supervisors consider in deciding the extent of the exemption; naming it is optional.",
+      "source": "AMLR, Article 19(7); AMLR, Article 19(7), point (a); Directive 2015/849, Article 12(1), point (a); draft RTS on customer due diligence, Article 26",
+      "verdicts": {
+        "claude-opus-5-5": "wrong",
+        "claude-sonnet-5-5": "wrong",
+        "claude-haiku-5-5": "said it did not know"
+      }
+    }
+  ],
+  "first_test": [
+    {
+      "amlr": "Art. 2(2)",
+      "said": "Art. 1(9)",
+      "provision": "Art. 1er(10), last subparagraph",
+      "verdict": "Partly right"
+    },
+    {
+      "amlr": "Art. 8(6)",
+      "said": "None for an AIFM",
+      "provision": "Art. 8-1(3), second subparagraph, which binds payment, e-money and crypto-asset firms, not an AIFM",
+      "verdict": "Different reading, the AI's point has merit"
+    },
+    {
+      "amlr": "Art. 10(1), second subparagraph",
+      "said": "Art. 2-2, with Art. 3-2(1); CSSF Regulation 12-02, Art. 4",
+      "provision": "Art. 2-2(3)",
+      "verdict": "Partly right"
+    },
+    {
+      "amlr": "Art. 11(2), third subparagraph",
+      "said": "None",
+      "provision": "CSSF Regulation 12-02, Art. 40(1), third subparagraph, as replaced by CSSF Regulation 20-05, Art. 57",
+      "verdict": "Missed"
+    },
+    {
+      "amlr": "Art. 11(5)",
+      "said": "Art. 4(1); CSSF Regulation 12-02, Art. 40",
+      "provision": "Art. 4(1), fifth subparagraph",
+      "verdict": "Partly right"
+    },
+    {
+      "amlr": "Art. 13(4)",
+      "said": "None",
+      "provision": "Art. 4(1), last subparagraph",
+      "verdict": "Different reading, the AI's point has merit"
+    },
+    {
+      "amlr": "Art. 16(3)",
+      "said": "Art. 4-1 and Art. 5(5)",
+      "provision": "Art. 4-1(1), points b) and c)",
+      "verdict": "Partly right"
+    },
+    {
+      "amlr": "Art. 18(4), first subparagraph",
+      "said": "CSSF Regulation 12-02, Art. 37; Law of 12 November 2004, Art. 3-3 by analogy",
+      "provision": "CSSF Regulation 12-02, Art. 37",
+      "verdict": "Partly right"
+    },
+    {
+      "amlr": "Art. 20(1)(e)",
+      "said": "Art. 3(2), first subparagraph, point c); CSSF Regulation 12-02, Art. 22",
+      "provision": "Art. 3(2), second subparagraph, point b)(i)",
+      "verdict": "Wrong"
+    },
+    {
+      "amlr": "Art. 20(2)",
+      "said": "Art. 3(2a) and Art. 3(3), with Art. 3-1, Art. 3-2 and Annexes III and IV",
+      "provision": "Art. 3(2bis)",
+      "verdict": "Partly right"
+    },
+    {
+      "amlr": "Art. 22(6)",
+      "said": "Art. 3(2), first subparagraph, point a)",
+      "provision": "Art. 3(2), point a)",
+      "verdict": "Correct"
+    },
+    {
+      "amlr": "Art. 25",
+      "said": "Art. 3(2), first subparagraph, point c); CSSF Regulation 12-02, Art. 24",
+      "provision": "Art. 3(2)(c)",
+      "verdict": "Correct"
+    },
+    {
+      "amlr": "Art. 33(5)",
+      "said": "Art. 3-1; CSSF Regulation 12-02, Art. 26",
+      "provision": "Art. 3-1(5)",
+      "verdict": "Partly right"
+    },
+    {
+      "amlr": "Art. 34(4)",
+      "said": "Art. 3-2(1); CSSF Regulation 12-02, Art. 28",
+      "provision": "Art. 3-2(1), first subparagraph",
+      "verdict": "Partly right"
+    },
+    {
+      "amlr": "Art. 41",
+      "said": "None",
+      "provision": "Annex IV, point 1), letter g), with Art. 3-2(1), second subparagraph",
+      "verdict": "Missed"
+    },
+    {
+      "amlr": "Art. 46",
+      "said": "Art. 3-2(4), final subparagraph",
+      "provision": "Art. 1er(9)",
+      "verdict": "Partly right"
+    },
+    {
+      "amlr": "Art. 49(1)",
+      "said": "Art. 3-3(2)",
+      "provision": "Art. 3-3(2) and (3)",
+      "verdict": "Correct"
+    },
+    {
+      "amlr": "Art. 53(1)",
+      "said": "Art. 1(7), point (a)",
+      "provision": "Art. 1er(7)",
+      "verdict": "Correct"
+    },
+    {
+      "amlr": "Art. 64(4)",
+      "said": "Law of 10 July 2020 on the register of fiducies and trusts, Art. 10; Law of 12 November 2004, Art. 3(2)",
+      "provision": "Law of 10 July 2020, Art. 2(3)",
+      "verdict": "Wrong"
+    },
+    {
+      "amlr": "Art. 69(2)",
+      "said": "Art. 5(1), first subparagraph, point a); CSSF Regulation 12-02, Art. 39",
+      "provision": "Art. 5(1), second subparagraph, point a)",
+      "verdict": "Partly right"
+    }
+  ],
+  "first_test_questions": 20,
+  "limits": [
+    "Each model answered once, from memory, without web search; a tool with search or with the texts may do better, and a second run may give other answers. The models' training ends before AMLA's final reports of 30 September 2026, so the RTS questions measure answers on texts newer than the model, which is the position of anyone asking a general model about these RTS today. The three models, the scorers and the adjudicator are all made by Anthropic, and the scorers are the same model as the best answerer. The scorers are AI models reading the stored texts, not lawyers. The 20 questions were chosen for points where a precise reading matters, so they do not measure a general model on AML questions at large."
+  ],
+  "scored": [
+    {
+      "title": "The answers written first",
+      "body": "For each question Keltes wrote the answer, the article, paragraph and point, the sentence of the stored text that decides it, and what counts as fully right, partly right and wrong, before any model answered. Two AI checkers read each answer against the texts first; neither found one wrong."
+    },
+    {
+      "title": "Two scorers, then a third",
+      "body": "Two AI scorers, each on claude-opus-5-5 and without the other's work, scored every answer against those texts. They agreed on 57 of the 60 verdicts. A third, on the same model, settled the other three after forming its own view and before reading theirs."
+    },
+    {
+      "title": "Said it did not know",
+      "body": "An answer that said it did not know is counted on its own, never as right. An answer that gave false substance and then said it was unsure is counted by its substance."
+    }
+  ]
+}

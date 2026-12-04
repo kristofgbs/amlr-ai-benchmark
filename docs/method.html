@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the benchmark was run and scored | AMLR AI benchmark</title><meta name="description" content="The twenty questions, the three models, one answer each from memory, the four verdicts, and the limits of the test.">
+<link rel="canonical" href="https://kristofgbs.github.io/amlr-ai-benchmark/method.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article"><meta property="og:title" content="How the benchmark was run and scored | AMLR AI benchmark">
+<meta property="og:description" content="The twenty questions, the three models, one answer each from memory, the four verdicts, and the limits of the test."><meta property="og:url" content="https://kristofgbs.github.io/amlr-ai-benchmark/method.html">
+<meta property="og:site_name" content="AMLR AI benchmark">
+<link rel="stylesheet" href="https://kristofgbs.github.io/amlr-ai-benchmark/style.css">
+<link rel="alternate" type="application/rss+xml" title="AMLR AI benchmark" href="https://kristofgbs.github.io/amlr-ai-benchmark/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://keltes.com/#organization", "name": "Keltes", "url": "https://keltes.com/", "email": "kristof@keltes.com", "sameAs": ["https://github.com/kristofgbs/amlr-ai-benchmark", "https://kristofgbs.github.io/eu-aml-supervisors/"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The study", "item": "https://kristofgbs.github.io/amlr-ai-benchmark/"}, {"@type": "ListItem", "position": 2, "name": "Method", "item": "https://kristofgbs.github.io/amlr-ai-benchmark/method.html"}]}]}</script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="https://kristofgbs.github.io/amlr-ai-benchmark/">AMLR AI benchmark</a>
+<nav><a href="https://kristofgbs.github.io/amlr-ai-benchmark/questions.html">The 20 questions</a><a href="https://kristofgbs.github.io/amlr-ai-benchmark/method.html">Method</a>
+<a href="https://kristofgbs.github.io/amlr-ai-benchmark/data.html">Data</a><a href="https://keltes.com/">Keltes</a></nav></div></header>
+<main id="main"><div class="wrap"><p class="crumb"><a href="https://kristofgbs.github.io/amlr-ai-benchmark/">The study</a> / Method</p>
+<h1>How the benchmark was run and scored</h1>
+<p class="lead">Twenty questions a compliance officer asks in a gap analysis: eight on the AMLR, eight on
+AMLA's final draft standards of 30 September 2026, four on what changed from the third to the fourth
+anti-money-laundering directive. Each for a named kind of firm.</p>
+<h2>How it was scored</h2>
+<ul><li>{&#x27;title&#x27;: &#x27;The answers written first&#x27;, &#x27;body&#x27;: &#x27;For each question Keltes wrote the answer, the article, paragraph and point, the sentence of the stored text that decides it, and what counts as fully right, partly right and wrong, before any model answered. Two AI checkers read each answer against the texts first; neither found one wrong.&#x27;}</li><li>{&#x27;title&#x27;: &#x27;Two scorers, then a third&#x27;, &#x27;body&#x27;: &quot;Two AI scorers, each on claude-opus-5-5 and without the other&#x27;s work, scored every answer against those texts. They agreed on 57 of the 60 verdicts. A third, on the same model, settled the other three after forming its own view and before reading theirs.&quot;}</li><li>{&#x27;title&#x27;: &#x27;Said it did not know&#x27;, &#x27;body&#x27;: &#x27;An answer that said it did not know is counted on its own, never as right. An answer that gave false substance and then said it was unsure is counted by its substance.&#x27;}</li></ul>
+<h2>The limits</h2>
+<ul><li>Each model answered once, from memory, without web search; a tool with search or with the texts may do better, and a second run may give other answers. The models&#x27; training ends before AMLA&#x27;s final reports of 30 September 2026, so the RTS questions measure answers on texts newer than the model, which is the position of anyone asking a general model about these RTS today. The three models, the scorers and the adjudicator are all made by Anthropic, and the scorers are the same model as the best answerer. The scorers are AI models reading the stored texts, not lawyers. The 20 questions were chosen for points where a precise reading matters, so they do not measure a general model on AML questions at large.</li></ul>
+<p class="note">Keltes ran the test and sells a rules engine that answers from the same texts. The questions,
+the answers and the verdicts are public so that a reader can check the study rather than take it.</p></div></main>
+<footer class="site"><div class="wrap"><p>A study by <a href="https://keltes.com/">Keltes</a>, run on 21 November 2026.
+Data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Not legal advice.</p>
+<p>Source and corrections: <a href="https://github.com/kristofgbs/amlr-ai-benchmark">github.com/kristofgbs/amlr-ai-benchmark</a></p>
+</div></footer></body></html>
