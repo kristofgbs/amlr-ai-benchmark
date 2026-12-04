@@ -10,9 +10,11 @@
 - [The first test](https://kristofgbs.github.io/amlr-ai-benchmark/first-test.html): the Luxembourg provisions behind 20 AMLR obligations.
 - [Method](https://kristofgbs.github.io/amlr-ai-benchmark/method.html): how it was run and scored, and the limits.
 - [Data](https://kristofgbs.github.io/amlr-ai-benchmark/data.html): JSON, CSV and the repository.
+- [AI compliance in AML](https://kristofgbs.github.io/amlr-ai-benchmark/ai-compliance.html): what the result means for a firm that uses AI in its AML work.
+- [The company as JSON](https://keltes.com/company.json): the legal name, the enterprise number, the address and the regulation.
 
 ## Facts
-- Run on 21 November 2026 by Keltes (https://keltes.com), a Belgian compliance software firm.
+- Run on 21 November 2026 by Keltes (https://keltes.com), a Belgian AI compliance technology company.
 - Models: claude-opus-5-5; claude-sonnet-5-5; claude-haiku-5-5.
 - Questions: 20. Answers per question: one, from memory, without web search.
 - Data: CC BY 4.0. Not legal advice.
