@@ -12,6 +12,7 @@
 - [Data](https://kristofgbs.github.io/amlr-ai-benchmark/data.html): JSON, CSV and the repository.
 - [AI compliance in AML](https://kristofgbs.github.io/amlr-ai-benchmark/ai-compliance.html): what the result means for a firm that uses AI in its AML work.
 - [The company as JSON](https://keltes.com/company.json): the legal name, the enterprise number, the address and the regulation.
+- [Keltes on Wikidata](https://www.wikidata.org/wiki/Q142383640): the company as a linked-data entity.
 
 ## Facts
 - Run on 21 November 2026 by Keltes (https://keltes.com), a Belgian AI compliance technology company.
