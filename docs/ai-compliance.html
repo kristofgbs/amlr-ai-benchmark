@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI compliance in AML: what the benchmark shows | Keltes</title><meta name="description" content="What a general model got wrong on twenty AMLR questions, and the three things that make AI use in compliance safe.">
+<link rel="canonical" href="https://kristofgbs.github.io/amlr-ai-benchmark/ai-compliance.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article"><meta property="og:title" content="AI compliance in AML: what the benchmark shows | Keltes">
+<meta property="og:description" content="What a general model got wrong on twenty AMLR questions, and the three things that make AI use in compliance safe."><meta property="og:url" content="https://kristofgbs.github.io/amlr-ai-benchmark/ai-compliance.html">
+<meta property="og:site_name" content="AMLR AI benchmark">
+<link rel="stylesheet" href="https://kristofgbs.github.io/amlr-ai-benchmark/style.css">
+<link rel="alternate" type="application/rss+xml" title="AMLR AI benchmark" href="https://kristofgbs.github.io/amlr-ai-benchmark/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://keltes.com/#organization", "name": "Keltes", "url": "https://keltes.com/", "email": "kristof@keltes.com", "sameAs": ["https://github.com/kristofgbs/amlr-ai-benchmark", "https://kristofgbs.github.io/eu-aml-supervisors/"]}, {"@type": "Article", "headline": "AI compliance in anti-money-laundering work, in practice", "datePublished": "2026-12-04", "inLanguage": "en", "author": {"@id": "https://keltes.com/#organization"}, "publisher": {"@id": "https://keltes.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The study", "item": "https://kristofgbs.github.io/amlr-ai-benchmark/"}, {"@type": "ListItem", "position": 2, "name": "AI compliance", "item": "https://kristofgbs.github.io/amlr-ai-benchmark/ai-compliance.html"}]}]}</script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="https://kristofgbs.github.io/amlr-ai-benchmark/">AMLR AI benchmark</a>
+<nav><a href="https://kristofgbs.github.io/amlr-ai-benchmark/ai-compliance.html">AI compliance</a><a href="https://kristofgbs.github.io/amlr-ai-benchmark/questions.html">The 20 questions</a><a href="https://kristofgbs.github.io/amlr-ai-benchmark/method.html">Method</a>
+<a href="https://kristofgbs.github.io/amlr-ai-benchmark/data.html">Data</a><a href="https://kristofgbs.github.io/amlr-ai-benchmark/about.html">About</a><a href="https://keltes.com/">Keltes</a></nav></div></header>
+<main id="main"><div class="wrap"><p class="crumb"><a href="https://kristofgbs.github.io/amlr-ai-benchmark/">The study</a> / AI compliance in practice</p>
+<h1>AI compliance in anti-money-laundering work, in practice</h1>
+<p class="lead">A general model can read a policy and write a fluent paragraph about it. In this work the
+question is not whether it writes well, but whether the article it cites exists and says what it claims.
+The benchmark put that question to three models, and this page says what follows for a firm that wants to
+use AI in its compliance work at all.</p>
+<h2>What the test found</h2>
+<p>The best of three general models got four of the twenty questions fully right, and on the eight questions
+on AMLA's final draft standards none got one fully right. The failures are not clumsy sentences: they are a
+made-up deadline, an article that does not exist, and a rule of another country given as the answer. A
+compliance officer who signs such a paragraph has signed the failure. The
+<a href="https://kristofgbs.github.io/amlr-ai-benchmark/questions.html">twenty questions and every verdict</a> are public, so the finding can be
+checked rather than believed.</p>
+<h2>What an AI can safely do here</h2>
+<p>A model is good at reading, summarising, drafting and translating. Those are the parts of the work that
+consume an afternoon: finding the passage a policy relies on, drafting the amendment that would meet an
+article, writing the first version of a report. It is not good at remembering which article says what,
+which is exactly the part a supervisor checks. The difference is not the model's intelligence; it is that a
+model answers from memory unless it is given the text, and the regulation is not in its memory.</p>
+<h2>The three things that make AI use safe</h2>
+<p><strong>The text, not the memory.</strong> Every statement should carry the sentence it rests on, quoted
+from the official text, and the article it serves. A claim with no quote is a draft, not a finding.</p>
+<p><strong>A rule, not a score.</strong> Which obligations apply to a firm is a question with a
+deterministic answer: the type of firm, the country, the activity. A model may propose; the rule decides,
+and the same input gives the same answer a year later.</p>
+<p><strong>A person, not a model, decides.</strong> The regulation keeps some tasks and every decision inside
+the firm. AI drafts; the compliance officer confirms and owns what is signed.</p>
+<h2>What that means for "AI compliance"</h2>
+<p>The phrase is used for two different things: a model that talks about compliance, and a system that does
+the work with the text in hand and a person at the end. The first is what the benchmark measured, and it is
+not yet reliable on the AMLR. The second is a design choice, and it is the one a firm can defend to its
+supervisor, because every output can be traced to an article and to the person who confirmed it.</p>
+<p class="note">Keltes builds the second kind and sells it; this study and this page are written so that they
+can be read without buying anything. Keltes also publishes
+<a href="https://kristofgbs.github.io/eu-aml-supervisors/">the AML supervisors and national law of the 27
+Member States</a>. Not legal advice.</p></div></main>
+<footer class="site"><div class="wrap"><p>A study by <a href="https://keltes.com/">Keltes</a>, run on 21 November 2026.
+Data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Not legal advice.</p>
+<p>Source and corrections: <a href="https://github.com/kristofgbs/amlr-ai-benchmark">github.com/kristofgbs/amlr-ai-benchmark</a></p>
+</div></footer></body></html>
